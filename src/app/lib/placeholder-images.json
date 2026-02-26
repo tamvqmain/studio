@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Abstract digital network",
+      "imageUrl": "https://picsum.photos/seed/tech1/1200/800",
+      "imageHint": "digital network"
+    },
+    {
+      "id": "chatgpt-sub",
+      "description": "ChatGPT Plus upgrade",
+      "imageUrl": "https://picsum.photos/seed/ai/400/300",
+      "imageHint": "artificial intelligence"
+    },
+    {
+      "id": "youtube-premium",
+      "description": "YouTube Premium family upgrade",
+      "imageUrl": "https://picsum.photos/seed/video/400/300",
+      "imageHint": "streaming video"
+    },
+    {
+      "id": "google-one",
+      "description": "Google One Storage",
+      "imageUrl": "https://picsum.photos/seed/cloud/400/300",
+      "imageHint": "cloud storage"
+    },
+    {
+      "id": "proton-mail",
+      "description": "Proton Mail account",
+      "imageUrl": "https://picsum.photos/seed/secure/400/300",
+      "imageHint": "secure email"
+    }
+  ]
+}
